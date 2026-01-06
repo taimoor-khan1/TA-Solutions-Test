@@ -1,0 +1,36 @@
+.table-responsive {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.875rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.5rem;
+  }
+
+  .badge {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .table-responsive {
+    max-height: 400px;
+  }
+
+  .table th:nth-child(1),
+  .table td:nth-child(1) {
+    min-width: 120px;
+  }
+
+  .table th:nth-child(7),
+  .table td:nth-child(7) {
+    display: none;
+  }
+}
+

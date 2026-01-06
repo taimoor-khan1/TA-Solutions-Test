@@ -1,0 +1,21 @@
+Use the currency API to create a currency converter; the converter should utilize the API to allow conversions of all currencies they support dynamically. Use hooks and states where possible, and only use functional components for this task.
+
+Also, store a record of all the currency conversions done by a user and list them with date and time in the UI. This record should persist even if the website is reloaded.
+
+Bonus feature for a confirmed successful submission:
+Use the historical exchange rate endpoint to allow the user to select a date and use the exchange rate at that date in history to convert currencies.
+
+Further details:
+1. There should be a dropdown to select the currency for both ends.
+2. Should show loaders for any requests.
+3. Should be a mobile-first view. It should be perfect for mobiles.
+4. Currency API must be used from the backend since we cannot use the API key publicly.
+5. Backend should be in Nest JS..
+
+Libraries required:
+Bootstrap
+NestJS
+
+API Documentation: https://freecurrencyapi.com/docs/
+API key: 4E0VK7BnkdeUuh1vegAt808v2IUjzUR6lxcvBMT2
+
