@@ -2,6 +2,7 @@ import React from 'react';
 import './ConversionHistory.css';
 
 const ConversionHistory = ({ history }) => {
+// eslint-disable-next-line no-unused-vars
   const formatDate = (dateString) => {
     const date = new Date(dateString);
     return date.toLocaleDateString('en-US', {
