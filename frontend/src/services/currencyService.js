@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:3001/api/currency';
+const API_BASE_URL = 'https://ta-solutions-test-production.up.railway.app/api/currency';
 
 export const currencyService = {
   async getCurrencies() {
