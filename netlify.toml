@@ -1,0 +1,13 @@
+[build]
+  command = "cd frontend && npm install && npm run build"
+  publish = "frontend/build"
+
+[build.environment]
+  NODE_VERSION = "18"
+  REACT_APP_API_URL = "https://your-backend-url.herokuapp.com/api/currency"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
